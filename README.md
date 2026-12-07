@@ -20,7 +20,7 @@ b=np.linalg.inv(a)
 print(b)
 ```
 ## Output:
-<img width="986" height="930" alt="image" src="https://github.com/user-attachments/assets/07fa716f-875e-4680-ac88-45eccb220624" />
+<img width="1470" height="956" alt="Screenshot 2026-12-07 at 9 13 15 AM" src="https://github.com/user-attachments/assets/61ab86b4-64e0-41e1-abb8-4f523d8fb79b" />
 
 ## Result:
 Thus the inverse of given matrix is successfully solved using python program
